@@ -184,7 +184,7 @@ This is the receipt that the spec meets the bar.
 
 Creating issues is outward-facing, so confirm before writing them. Then write one parent issue
 for the person to track, plus one child issue per package, using the house work-item grammar
-(`write-work-items`, if installed) and tier labels the dispatcher understands. Link the idea
+(`write-work-items`, if installed). Link the idea
 doc from the parent. If the source was an existing issue, that issue becomes the parent: edit
 it, don't duplicate it.
 
